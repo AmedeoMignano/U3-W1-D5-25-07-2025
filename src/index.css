@@ -1,0 +1,38 @@
+@media (min-width: 576px) {
+  .movie-img {
+    width: 220px;
+  }
+  .profile-img {
+    width: 220px;
+  }
+}
+
+@media (min-width: 768px) {
+  .movie-img {
+    width: 240px;
+  }
+  .profile-img {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+@media (min-width: 992px) {
+  .movie-img {
+    width: 260px;
+  }
+  .profile-img {
+    width: 180px;
+    height: 180px;
+  }
+}
+.bg_gray {
+  background-color: #333333;
+}
+.bg_gray2 {
+  background-color: #dbd6d6;
+}
+
+.gray-text {
+  color: rgb(75, 73, 73);
+}
