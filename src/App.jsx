@@ -10,12 +10,12 @@ function App() {
   return (
     <>
       <MyNavBar />
-      {/* <TvShowsHeader /> */}
-      {/* <Galerie name="Star Wars" />
+      <TvShowsHeader />
+      <Galerie name="Star Wars" />
       <Galerie name="Harry Potter" />
-      <Galerie name="Marvel" /> */}
+      <Galerie name="Marvel" />
       {/* sezione profilo */}
-      <EditProfile />
+      {/* <EditProfile /> */}
       {/* sezione Settings */}
       {/* <Settings /> */}
       <MyFooter />
